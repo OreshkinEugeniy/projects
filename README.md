@@ -7,11 +7,12 @@
 ## Запуск
 ```bash
 docker compose up --build -d
-
+```
 
 ##Статус контейнеров (healthcheck)
 ```bash
 docker compose ps
+```
 
 ##Проверка работоспособности
 ```bash
@@ -19,13 +20,17 @@ docker compose up --build -d
 docker compose ps
 curl http://localhost
 docker compose logs -f
+```
 
-##Ожидаемый ответ
+##Ожидаемый ответ:
+```
 Hello from Effective Mobile!
+```
 
 ##Остановка
 ```bash
 docker compose down
+```
 
 # краткое описание архитектуры
 
